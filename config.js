@@ -8,7 +8,7 @@ window.CFG = {
   /* Chave Pix ainda de EXEMPLO: troque pela de vocês */
   pix: { chave: "pix.exemplo@exemplo.com.br", nome: "Bernardo", cidade: "Brasilia" },
   /* URL do Apps Script (termina em /exec). Vazio = modo demonstração, com os dados abaixo */
-  endpoint: ""
+  endpoint: "https://script.google.com/macros/s/AKfycbwe2ebey3I2-phbpo3tPo9TADstr0wBc9GZm9G5GPLJ4sxultUDa_sstM2l0k6JDUcT/exec"
 };
 
 window.LOCAIS = [
